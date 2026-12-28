@@ -7,7 +7,8 @@ import argparse
 import traceback
 
 from enum import Enum
-from collections import defaultdict, Iterable
+from collections import defaultdict
+from collections.abc import Iterable
 
 import common.rules
 import common.relog as relog
